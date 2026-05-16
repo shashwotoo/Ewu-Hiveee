@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FACC15; /* Brutalist Yellow */
+  --color-secondary: #000000; /* Black */
+  --color-accent: #FFFFFF; /* White */
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-[#FACC15] text-black font-sans;
+}
+
+/* Brutalist Utility Classes */
+.brutalist-border {
+  @apply border-4 border-black;
+}
+
+.brutalist-border-thin {
+  @apply border-2 border-black;
+}
+
+.brutalist-shadow {
+  box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+}
+
+.brutalist-shadow-sm {
+  box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+}
+
+.brutalist-shadow-primary {
+  box-shadow: 8px 8px 0px 0px var(--color-primary);
+}
+
+.brutalist-card {
+  @apply bg-white border-4 border-black p-6;
+  box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+}
+
+.brutalist-button {
+  @apply bg-white border-2 border-black font-black uppercase text-xs px-4 py-2 hover:bg-black hover:text-white transition-colors active:translate-x-[2px] active:translate-y-[2px] active:shadow-none;
+}
+
+.brutalist-button-primary {
+  @apply bg-primary border-2 border-black font-black uppercase text-xs px-4 py-2 hover:bg-black hover:text-white transition-colors;
+}
+
+.font-black-italic {
+  @apply font-black italic tracking-tighter uppercase;
+}
+
+/* Remove default rounding */
+* {
+  border-radius: 0 !important;
+}

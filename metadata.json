@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: Final EWU Hive",
+  "description": "A student ecosystem app for East West University (Dhaka) with notes, faculty reviews, marketplace, and task escrow system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
